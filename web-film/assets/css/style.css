@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+main{
+    background-color: #9b9393;
+}
+header{
+    background: url('../images/bg/main.jpg');
+    height: 90vh;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+}
+nav{
+    display:flex;
+    background-color: rgba(0, 0, 0, 0.7);
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    position: fixed;
+    color: white;
+}
+.home{
+    justify-content: center;
+    align-items: center;
+    color: white
+    ;
+        height: 90vh;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+}
+header div h3{
+    background-color: red;
+    padding: 5px;
+    border-radius: 10px;
+    color: white;
+}
+nav h1{
+    font-weight: bold;
+    border: 2px solid white;
+    padding: 5px;
+    margin: 10px;
+    border-radius: 7px;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+}
+nav ul li{
+    margin: 10px;
+    list-style: none;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+nav ul li a:hover{
+   color: blue;
+   text-decoration: underline;
+}
+.superhero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.superhero .card img{
+    width: 200px;
+    border-radius: 15px
+}
+.superhero .card{
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+}
+.superhero .card button{
+    background-color: orange;
+    padding: 5PX;
+    border-radius: 7px;
+}
+.h1superhero{
+    color: white;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-decoration: underline;
+}
+footer{
+    width: 100%;
+    background-color: brown;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+.trending{
+    background-color: orangered;
+}

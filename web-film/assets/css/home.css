@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    margin: 0;
+}
+
+main {
+    background-color: #000000;
+}
+
+header {
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 25px;
+}
+
+nav {
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.7);
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    color: white;
+    top: 0;
+    left: 0;
+}
+
+nav h1 {
+    font-weight: bold;
+    border: 2px solid white;
+    padding: 5px;
+    margin: 10px;
+    border-radius: 7px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: blue;
+    text-decoration: underline;
+}
+
+.home {
+    justify-content: center;
+    align-items: center;
+    color: white;
+    height: 90vh;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+}
+
+header div h3 {
+    background-color: red;
+    padding: 5px;
+    border-radius: 10px;
+    color: white;
+}
+
+img {
+    margin-top: 100px;
+    width: 300px;
+    border-radius: 15px;
+}
+
+.film-synopsis {
+    max-width: 500px;
+    margin: auto;
+    background-color: orange;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    color: white;
+    padding: 20px;
+    text-align: left;
+}
+
+.film-synopsis h2 {
+    margin-top: 0;
+}
+
+.container-tombol {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 15px;
+    z-index: 999;
+    margin-bottom: 45px;
+}
+
+.tombol1 {
+    padding: 10px 20px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.tombol1:hover {
+    background-color: #2980b9;
+}
+
+footer {
+    width: 100%;
+    background-color: brown;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    margin-top: 100px;
+}
+.tombol2 {
+    padding: 10px 20px;
+    background-color: #71db34;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.tombol2:hover {
+    background-color: #2980b9;
+}
+.tombol3 {
+    padding: 10px 20px;
+    background-color: #ff0000;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.tombol3:hover {
+    background-color: #2980b9;
+}
+
